@@ -7,7 +7,7 @@ int main(){
     int arr[n] = {} ;
     int sum = 0 ; 
         for(int i = 0 ; i < n; i++){
-        cout<<"Enter the Number in "<<i <<" :"<<endl; 
+        cout<<"Enter the Number in "<<i+1 <<" :"<<endl; 
         cin>>arr[i];
         sum+=arr[i] ; 
     } 
