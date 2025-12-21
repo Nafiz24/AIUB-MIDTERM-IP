@@ -1,0 +1,7 @@
+FINALS SYLLABUS:
+1. Function 
+2. Pointer 
+3. Class,Objects 
+4. Constructor , Destructor
+5. Access & Modifier
+6. Inheritance
